@@ -10,7 +10,7 @@ import tarfile
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-BASE = "https://github.com/hydrogen1999/MOSAIC-Q/releases/download/datasets-v1/"
+BASE = "https://github.com/thinhnguyencong/MOSAIC-Q/releases/download/datasets-v1/"
 ASSETS = json.loads((HERE / "datasets.json").read_text())
 NAMES = {name.removeprefix("mosaic-q-").removesuffix(".tar.gz"): name for name in ASSETS}
 PHOTOS = json.loads((HERE / "opencv_samples.json").read_text())

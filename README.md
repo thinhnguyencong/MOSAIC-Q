@@ -4,7 +4,7 @@
 
 Thinh Nguyen-Cong and Thang N. Dinh · Virginia Commonwealth University · AAAI 2027
 
-[Download datasets](https://github.com/hydrogen1999/MOSAIC-Q/releases/tag/datasets-v1) · [Data and reproducibility guide](DATASETS.md) · [SHA-256 manifest](scripts/datasets.json)
+[Download datasets](https://github.com/thinhnguyencong/MOSAIC-Q/releases/tag/datasets-v1) · [Data and reproducibility guide](DATASETS.md) · [SHA-256 manifest](scripts/datasets.json)
 
 MOSAIC-Q studies what a quantum cloud provider can infer from a compiled Ising problem before any annealing takes place. The first stage estimates chains of physical qubits and reconstructs a logical optimization problem. The second stage studies application-level structure in portfolios and image segmentation. The experiments also cover MaxCut, maximum independent set, embedding choices, and six defense families.
 
@@ -15,7 +15,7 @@ The saved experiments can be scored offline. The QPU archive contains measuremen
 Use Python 3.12 on Linux or macOS. Run commands from the repository root. The downloader uses curl and checks SHA-256 before extracting files.
 
 ```bash
-git clone https://github.com/hydrogen1999/MOSAIC-Q.git
+git clone https://github.com/thinhnguyencong/MOSAIC-Q.git
 cd MOSAIC-Q
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -58,7 +58,7 @@ The first command after the download scores 240 predictions on 120 paired test c
 | [experiments/portfolio](experiments/portfolio) and [experiments/image_seg](experiments/image_seg) | Application-specific generators and evaluation |
 | [scripts](scripts) | Verified downloads, offline QPU audit and plotting helpers |
 
-The repository includes the main checkpoints. The [versioned release](https://github.com/hydrogen1999/MOSAIC-Q/releases/tag/datasets-v1) holds the larger data files, additional weights, predictions and measurement records. Use only trusted checkpoints when loading PyTorch or joblib files.
+The repository includes the main checkpoints. The [versioned release](https://github.com/thinhnguyencong/MOSAIC-Q/releases/tag/datasets-v1) holds the larger data files, additional weights, predictions and measurement records. Use only trusted checkpoints when loading PyTorch or joblib files.
 
 ## Citation
 

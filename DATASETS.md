@@ -1,6 +1,6 @@
 # MOSAIC-Q research data
 
-The [datasets-v1 release](https://github.com/hydrogen1999/MOSAIC-Q/releases/tag/datasets-v1) contains seven archives. Each archive extracts into project-relative paths. You can request any combination of groups.
+The [datasets-v1 release](https://github.com/thinhnguyencong/MOSAIC-Q/releases/tag/datasets-v1) contains seven archives. Each archive extracts into project-relative paths. You can request any combination of groups.
 
 ```bash
 python scripts/download_data.py data-v4 qpu
